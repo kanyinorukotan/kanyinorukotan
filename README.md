@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Kanyin David Orukotan
 
@@ -16,6 +16,11 @@ I work where data quality meets AI reliability: evaluating model output against 
 
 My method is the same in every engagement — define the rubric, gather the evidence, score it reproducibly, and write the finding so that someone else can verify it.
 
+## Currently
+
+- **AI Red Team Specialist — Alice (via GetBlend), from November 2026.** Red-teaming AI systems through The Alice Collective, testing AI guardrails with adversarial prompts and assessing responses against expected guardrail behaviour.
+- **Video Annotation Specialist — BLEND (GetBlend), October 2026.** Complex video annotation: segmentation, trimming and reviewing, including frame-accurate hierarchical labelling of bimanual robot-manipulation video.
+
 ## Core areas
 
 | Area | What I do | Evidence |
@@ -31,7 +36,7 @@ My method is the same in every engagement — define the rubric, gather the evid
 | :--- | :--- | :--- |
 | [**ARKX AI Agent Security CTF**](https://github.com/kanyinorukotan/arkx-ai-security-ctf) | All six levels solved. Documented and reproduced code injection, insecure deserialization, out-of-band exfiltration, multi-agent privilege escalation, and a TOCTOU race condition, with each finding mapped to a known framework. | OWASP LLM Top 10 · MITRE ATLAS |
 | [**AI Red-Team Portfolio**](https://github.com/kanyinorukotan/ai-red-team-portfolio) | Independent prompt-injection assessments written up with documented methodology, reproduction steps, and evidence. | LLM security · Test design |
-| [**Robot Video Annotation**](https://github.com/kanyinorukotan/robot-video-annotation) | Frame-accurate hierarchical L1/L2/L3 labelling of bimanual robot-manipulation video, including a self-audit of gripper-state and arm errors and a validator-triage workflow. | Structured annotation · QA audit |
+| [**Robot Video Annotation**](https://github.com/kanyinorukotan/robot-video-annotation) | For BLEND (GetBlend). Frame-accurate hierarchical L1/L2/L3 labelling of bimanual robot-manipulation video, including a self-audit of gripper-state and arm errors and a validator-triage workflow. | Structured annotation · QA audit |
 | [**LLM Image-Understanding Evaluation**](https://github.com/kanyinorukotan/ai-photo-data-annotation) | Evaluation workbook comparing three models across 25 prompts on five road-scene images, scored with a weighted rubric for accuracy, completeness, clarity, and uncertainty. | Excel · Rubric design · Comparative analysis |
 | [**Vision Data Annotation**](https://github.com/kanyinorukotan/ai-photo-data-annotation) | 350+ road and traffic images annotated for vehicles, pedestrians, and signals, with model detections and confidence scores checked against human labels under occlusion and poor lighting. | CVAT · Label Studio · Roboflow · YOLO |
 | [**HR Attrition Analysis**](https://github.com/kanyinorukotan/HR-Employee-Attrition-Analysis) | SQL analysis identifying the workforce segments most closely associated with higher turnover, written for a non-technical audience. | MySQL · Excel |

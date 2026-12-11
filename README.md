@@ -21,6 +21,12 @@ My method is the same in every engagement — define the rubric, gather the evid
 - **AI Red Team Specialist — Alice (via GetBlend), from November 2026.** Red-teaming AI systems through The Alice Collective, testing AI guardrails with adversarial prompts and assessing responses against expected guardrail behaviour.
 - **Video Annotation Specialist — BLEND (GetBlend), October 2026.** Complex video annotation: segmentation, trimming and reviewing, including frame-accurate hierarchical labelling of bimanual robot-manipulation video.
 
+## Experience
+
+- **Odin Writer, Mercor, Oct-Nov 2026:** Recorded realistic professional tasks using TaskRecorder to create training data for AI models. Project paused 4 Nov 2026 and concluded 28 Nov 2026.
+- **Project Dawn Reviewer, Mercor, Dec 2026:** Offer accepted Dec 2026; contract paused before work began, no hours logged and no reviews completed.
+- **Manual Software Tester, Test IO, Dec 2026-present:** Exploratory testing of web and mobile apps, reporting functional, visual and content bugs with reproduction steps and screenshot or video evidence.
+
 ## Core areas
 
 | Area | What I do | Evidence |

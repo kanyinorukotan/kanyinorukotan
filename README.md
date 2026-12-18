@@ -18,7 +18,7 @@ My method is the same in every engagement — define the rubric, gather the evid
 
 ## Currently
 
-- **AI Red Team Specialist — Alice (via GetBlend), from November 2026.** Red-teaming AI systems through The Alice Collective, testing AI guardrails with adversarial prompts and assessing responses against expected guardrail behaviour.
+- **AI Red Team Specialist - AI trust and safety client via GetBlend, Remote, Nov 2026 to Dec 2026.** Adversarial testing of AI safety guardrails on assignment through a specialist network.
 - **Video Annotation Specialist — BLEND (GetBlend), October 2026.** Complex video annotation: segmentation, trimming and reviewing, including frame-accurate hierarchical labelling of bimanual robot-manipulation video.
 
 ## Experience

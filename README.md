@@ -14,12 +14,12 @@
 
 I work where data quality meets AI reliability: evaluating model output against evidence, red-teaming agentic systems for security failures, annotating vision datasets, and building the dashboards and reports that make the findings usable.
 
-My method is the same in every engagement — define the rubric, gather the evidence, score it reproducibly, and write the finding so that someone else can verify it.
+My method is the same in every engagement - define the rubric, gather the evidence, score it reproducibly, and write the finding so that someone else can verify it.
 
 ## Currently
 
 - **AI Red Team Specialist - AI trust and safety client via GetBlend, Remote, Nov 2026 to Dec 2026.** Adversarial testing of AI safety guardrails on assignment through a specialist network.
-- **Video Annotation Specialist — BLEND (GetBlend), October 2026.** Complex video annotation: segmentation, trimming and reviewing, including frame-accurate hierarchical labelling of bimanual robot-manipulation video.
+- **Video Annotation Specialist - BLEND (GetBlend), October 2026.** Complex video annotation: segmentation, trimming and reviewing, including frame-accurate hierarchical labelling of bimanual robot-manipulation video.
 
 - AI Platform Reviewer via GetBlend, Nov 2026, reviewed 13 CTF platform levels and gave feedback on usability, difficulty and bugs.
 
@@ -48,7 +48,7 @@ My method is the same in every engagement — define the rubric, gather the evid
 | [**LLM Image-Understanding Evaluation**](https://github.com/kanyinorukotan/ai-photo-data-annotation) | Evaluation workbook comparing three models across 25 prompts on five road-scene images, scored with a weighted rubric for accuracy, completeness, clarity, and uncertainty. | Excel · Rubric design · Comparative analysis |
 | [**Vision Data Annotation**](https://github.com/kanyinorukotan/ai-photo-data-annotation) | 350+ road and traffic images annotated for vehicles, pedestrians, and signals, with model detections and confidence scores checked against human labels under occlusion and poor lighting. | CVAT · Label Studio · Roboflow · YOLO |
 | [**HR Attrition Analysis**](https://github.com/kanyinorukotan/HR-Employee-Attrition-Analysis) | SQL analysis identifying the workforce segments most closely associated with higher turnover, written for a non-technical audience. | MySQL · Excel |
-| [**Coffee Sales Performance**](https://github.com/kanyinorukotan/coffee-sales-performance-dashboard) | Interactive dashboard covering revenue trends, product performance, loyalty membership, and geographic markets, 2019–2022. | Excel · PivotTables · XLOOKUP · Slicers |
+| [**Coffee Sales Performance**](https://github.com/kanyinorukotan/coffee-sales-performance-dashboard) | Interactive dashboard covering revenue trends, product performance, loyalty membership, and geographic markets, 2019-2022. | Excel · PivotTables · XLOOKUP · Slicers |
 
 ## Toolkit
 
@@ -77,7 +77,7 @@ My method is the same in every engagement — define the rubric, gather the evid
 
 ## Currently developing
 
-- SQL for analysis at depth — window functions, joins, and query design
+- SQL for analysis at depth - window functions, joins, and query design
 - Advanced Power BI modelling and DAX
 - LLM evaluation and benchmark design
 - AI agent security testing and framework mapping

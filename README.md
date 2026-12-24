@@ -2,7 +2,7 @@
 
 # Kanyin David Orukotan
 
-**Data & AI Quality Analyst** · AI Evaluation · AI Red-Teaming · Data Annotation · Analytics
+**Data & AI Quality Analyst** · AI Evaluation · AI Red-Teaming · Data Annotation · Analytics · OSINT & Fact-Checking
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanyin-orukotan)
 [![Email](https://img.shields.io/badge/Email-kayodave123%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kayodave123@gmail.com)
@@ -83,9 +83,13 @@ My method is the same in every engagement - define the rubric, gather the eviden
 - AI agent security testing and framework mapping
 - Data storytelling and analytical writing
 
+## OSINT & Fact-Checking
+
+[OSINT & Fact-Checking Portfolio](https://github.com/kanyinorukotan/osint-fact-checking-portfolio) - Post Analysis & Fact-Checking Auditor, CrowdGen by Appen (Sep-Nov 2025): helped build/maintain a database of Nigerian media outlets and social-media accounts, scored Nigerian media reliability, and verified 25+ security-incident images/videos. Tools: Python (web scraping), Google Earth Pro, Shodan, DNS lookups. Languages: English, French, Yoruba, Nigerian Pidgin.
+
 ## Contact
 
-Open to roles and contracts in **AI evaluation, AI red-teaming, data annotation quality assurance, and data analytics**.
+Open to roles and contracts in **AI evaluation, AI red-teaming, data annotation quality assurance, data analytics, and OSINT / fact-checking**.
 
 - **LinkedIn:** [linkedin.com/in/kanyin-orukotan](https://www.linkedin.com/in/kanyin-orukotan)
 - **Email:** [kayodave123@gmail.com](mailto:kayodave123@gmail.com)

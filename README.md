@@ -18,7 +18,7 @@ My method is the same in every engagement - define the rubric, gather the eviden
 
 ## Currently
 
-- **AI Red Team Specialist - AI trust and safety client via GetBlend, Remote, Nov 2026 to Dec 2026.** Adversarial testing of AI safety guardrails on assignment through a specialist network.
+- **AI Red Team Specialist - GetBlend, Remote, Nov 2026 to Dec 2026.** Adversarial testing of AI safety guardrails on assignment through a specialist network.
 - **Video Annotation Specialist - BLEND (GetBlend), October 2026.** Complex video annotation: segmentation, trimming and reviewing, including frame-accurate hierarchical labelling of bimanual robot-manipulation video.
 
 - AI Platform Reviewer via GetBlend, Nov 2026, reviewed 13 CTF platform levels and gave feedback on usability, difficulty and bugs.
